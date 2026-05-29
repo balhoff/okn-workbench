@@ -1,0 +1,7 @@
+.DS_Store
+.pi/.DS_Store
+node_modules/
+dist/
+
+.pi/okn-traces/
+.pi/okn-workbench/
